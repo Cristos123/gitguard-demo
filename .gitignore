@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment (use this instead of hardcoding secrets!)
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
